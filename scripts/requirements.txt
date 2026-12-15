@@ -1,0 +1,3 @@
+# No mandatory third-party packages required (Python 3.9+ standard library).
+# Optional: install dnspython if running on Windows without `dig` for MX/SPF/DMARC checks.
+dnspython>=2.6.0

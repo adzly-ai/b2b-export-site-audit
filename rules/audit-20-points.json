@@ -1,0 +1,200 @@
+{
+  "schema_version": "1.0.0",
+  "standard_name": "Adzly.ai B2B Export Website Engineering Audit Standard",
+  "maintained_by": "Adzly.ai",
+  "url": "https://adzly.ai/tools/",
+  "scoring": {
+    "max_score": 100,
+    "per_item_pass": 5,
+    "per_item_partial": 2.5,
+    "per_item_fail": 0,
+    "tiers": [
+      {
+        "min": 85,
+        "max": 100,
+        "label_en": "Healthy Engineering State",
+        "label_zh": "健康工程态"
+      },
+      {
+        "min": 60,
+        "max": 84.9,
+        "label_en": "Localized Leaks",
+        "label_zh": "局部漏水态"
+      },
+      {
+        "min": 0,
+        "max": 59.9,
+        "label_en": "High-Risk Black-Box Burn",
+        "label_zh": "高危空转态"
+      }
+    ]
+  },
+  "taxonomy_summary": {
+    "total_checks": 20,
+    "automated_tech": 6,
+    "hybrid": 8,
+    "manual_qualitative": 6
+  },
+  "checks": [
+    {
+      "id": "01",
+      "module": "asset_sovereignty",
+      "title_zh": "域名与 DNS 主控权",
+      "title_en": "Domain & DNS Ownership",
+      "check_type": "manual_qualitative",
+      "cli_supported": false
+    },
+    {
+      "id": "02",
+      "module": "asset_sovereignty",
+      "title_zh": "源码与架构独立性",
+      "title_en": "Source Code & Architecture Independence",
+      "check_type": "hybrid",
+      "cli_supported": false
+    },
+    {
+      "id": "03",
+      "module": "asset_sovereignty",
+      "title_zh": "数据后台最高权限",
+      "title_en": "GSC & GA4 Owner Permissions",
+      "check_type": "manual_qualitative",
+      "cli_supported": false
+    },
+    {
+      "id": "04",
+      "module": "asset_sovereignty",
+      "title_zh": "企业自域名询盘邮箱",
+      "title_en": "Self-Hosted Domain Inquiry Email",
+      "check_type": "hybrid",
+      "cli_supported": true
+    },
+    {
+      "id": "05",
+      "module": "technical_seo_indexing",
+      "title_zh": "基础技术抓取阻断",
+      "title_en": "Crawl & Indexing Blockers",
+      "check_type": "automated_tech",
+      "cli_supported": true
+    },
+    {
+      "id": "06",
+      "module": "technical_seo_indexing",
+      "title_zh": "核心产品页真实索引率",
+      "title_en": "Core Product Page Indexing Rate",
+      "check_type": "automated_tech",
+      "cli_supported": false
+    },
+    {
+      "id": "07",
+      "module": "technical_seo_indexing",
+      "title_zh": "海外访问速度与结构化数据",
+      "title_en": "Overseas CWV Speed & JSON-LD Schema",
+      "check_type": "automated_tech",
+      "cli_supported": true
+    },
+    {
+      "id": "08",
+      "module": "technical_seo_indexing",
+      "title_zh": "多语言规范配置",
+      "title_en": "Multilingual URL & hreflang Setup",
+      "check_type": "hybrid",
+      "cli_supported": true
+    },
+    {
+      "id": "09",
+      "module": "keyword_page_geo",
+      "title_zh": "“一簇一页”词页映射",
+      "title_en": "One-Cluster-One-Page Mapping",
+      "check_type": "hybrid",
+      "cli_supported": false
+    },
+    {
+      "id": "10",
+      "module": "keyword_page_geo",
+      "title_zh": "核心产品页 7 项必备字段",
+      "title_en": "7 Essential B2B Product Page Fields",
+      "check_type": "hybrid",
+      "cli_supported": false
+    },
+    {
+      "id": "11",
+      "module": "keyword_page_geo",
+      "title_zh": "事实核验与原创专业度",
+      "title_en": "Factory Catalog Fact Verification",
+      "check_type": "manual_qualitative",
+      "cli_supported": false
+    },
+    {
+      "id": "12",
+      "module": "keyword_page_geo",
+      "title_zh": "GEO（AI 搜索）机器可读性",
+      "title_en": "GEO Machine Readability (HTML Tables & Q&A)",
+      "check_type": "automated_tech",
+      "cli_supported": true
+    },
+    {
+      "id": "13",
+      "module": "inquiry_funnel",
+      "title_zh": "流量词精准度排查",
+      "title_en": "Search Query Buyer Intent Accuracy",
+      "check_type": "hybrid",
+      "cli_supported": false
+    },
+    {
+      "id": "14",
+      "module": "inquiry_funnel",
+      "title_zh": "高展示低点击页复盘",
+      "title_en": "High-Impression Low-CTR Page Iteration",
+      "check_type": "hybrid",
+      "cli_supported": false
+    },
+    {
+      "id": "15",
+      "module": "inquiry_funnel",
+      "title_zh": "移动端 RFQ 表单体验",
+      "title_en": "Mobile RFQ Form Usability",
+      "check_type": "automated_tech",
+      "cli_supported": true
+    },
+    {
+      "id": "16",
+      "module": "inquiry_funnel",
+      "title_zh": "发信送达与来源追踪",
+      "title_en": "RFQ Email Deliverability & Source Attribution",
+      "check_type": "automated_tech",
+      "cli_supported": true
+    },
+    {
+      "id": "17",
+      "module": "whitebox_delivery_sla",
+      "title_zh": "每周 10 分钟证物核查",
+      "title_en": "Weekly 10-Min Evidence Verification",
+      "check_type": "hybrid",
+      "cli_supported": false
+    },
+    {
+      "id": "18",
+      "module": "whitebox_delivery_sla",
+      "title_zh": "全流程白盒留痕与交接",
+      "title_en": "White-Box Audit Trail & Handover",
+      "check_type": "manual_qualitative",
+      "cli_supported": false
+    },
+    {
+      "id": "19",
+      "module": "whitebox_delivery_sla",
+      "title_zh": "修改响应与迭代时效",
+      "title_en": "Response & Page Turnaround SLA",
+      "check_type": "manual_qualitative",
+      "cli_supported": false
+    },
+    {
+      "id": "20",
+      "module": "whitebox_delivery_sla",
+      "title_zh": "合作底线与合同避坑",
+      "title_en": "Contract Guardrails & Four Never-Dos",
+      "check_type": "manual_qualitative",
+      "cli_supported": false
+    }
+  ]
+}
